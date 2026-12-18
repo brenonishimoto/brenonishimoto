@@ -1,4 +1,4 @@
-![Breno Header](./assets/header.png)
+![Breno Header](./header.png)
 
 - 🎓 B.Sc. in Computer Science — UNICAMP
 - 🤖 AI Engineer (formerly Fullstack Web Developer)
