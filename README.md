@@ -7,7 +7,7 @@
 
 I am an AI Engineer with a B.Sc. in Computer Science from UNICAMP and a background in Fullstack Web Development.
 
-Having transitioned from web development, I bridge the gap between cutting-edge AI models and production-ready applications—focusing on LLM Orchestration, RAG, and Multi-Agent Systems (MAS). My CS foundation gives me a strong edge in algorithms, data structures, and system design.  
+Having transitioned from web development, I bridge the gap between cutting-edge AI models and production-ready applications, focusing on LLM Orchestration, RAG, and Multi-Agent Systems (MAS). My CS foundation gives me a strong edge in algorithms, data structures, and system design.  
 
 I enjoy learning new technologies and continuously improving my skills. Currently, I am diving deeper into **Advanced RAG**, **LLM Evaluation (Evals)**, and taking AI systems reliably to production.
 
